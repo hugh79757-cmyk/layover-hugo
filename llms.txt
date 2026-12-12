@@ -1,0 +1,13 @@
+# Layover Guide
+
+## Introduction
+Make the most of airport layovers with short city tours, transit tips, and lounge guides. Plan a stopover that fits your connection time.
+
+## Main paths
+- `/` — Home
+- `/posts/` — All articles
+- `/sitemap.xml` — Full URL index
+- `/llms.txt` — This file
+
+## Citation
+Please cite the source URL (https://layover.techpawz.com/) when referencing content from this site.
